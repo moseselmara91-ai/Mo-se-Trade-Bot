@@ -1,2 +1,2 @@
-# Mo-se-Trade-Bot
+# Moise-Trade-Bot
 Robot trading pour tous... 
